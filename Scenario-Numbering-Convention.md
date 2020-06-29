@@ -3,10 +3,11 @@ When creating CRSS input files, files are created for the `HydrologyParameters.S
 The numbering convention uses the following for the ones place of the scenario number.
 
 - 1 = Observed Resampled, i.e., ISM applied to the historical record.
-- 2 = Direct Paleo Resampled
+- 2 = Direct Paleo Resampled (full Meko record used in Basin Study)
 - 3 = Paleo-conditioned
 - 4 = CMIP3 Downscaled GCM Projected-
 - 5 = CMIP5 Downscaled GCM Projected, BCSD downscaling, quantile mapping secondary bias correction
+- 6 = Paleo Resampled using Woodhouse "Lees B" data. Also uses ISM and the decimal number described below. 
 
 ## ISM Applied to Historical Record
 
