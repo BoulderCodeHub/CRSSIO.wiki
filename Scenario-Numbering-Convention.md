@@ -8,6 +8,7 @@ The numbering convention uses the following for the ones place of the scenario n
 - 4 = CMIP3 Downscaled GCM Projected-
 - 5 = CMIP5 Downscaled GCM Projected, BCSD downscaling, quantile mapping secondary bias correction
 - 6 = Paleo Resampled using Woodhouse "Lees B" data. Also uses ISM and the decimal number described below. 
+- 7 = Randomly resampled drought scenarios (Utah State University). Also uses decimal number described below to identify years that are resampled from.
 
 ## ISM Applied to Historical Record
 
