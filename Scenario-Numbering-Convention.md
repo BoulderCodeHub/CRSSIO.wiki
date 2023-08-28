@@ -6,6 +6,8 @@ The numbering convention uses the following for the ones place of the scenario n
 - 2 = Direct Paleo Resampled (full Meko record used in Basin Study)
 - 3 = Paleo-conditioned
 - 4 = CMIP3 Downscaled GCM Projected-
+  - 4 = CMIP3 used in 2012 Basin Study. Should be used in CRSS v5 and earlier. 
+  - 4.1 = Re-ran streamflow bias correction code using 2020 natural flows, which removed explicit modeling of phreatophytes. Should be used in CRSS v6.
 - 5 = CMIP5 Downscaled GCM Projected, BCSD downscaling, quantile mapping secondary bias correction
 - 6 = Paleo Resampled using Woodhouse "Lees B" data. Also uses ISM and the decimal number described below. 
 - 7 = Randomly resampled drought scenarios (Utah State University). Also uses decimal number described below to identify years that are resampled from.
